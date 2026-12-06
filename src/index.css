@@ -1,0 +1,335 @@
+/* basic */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f6;
+  color: #14202b;
+  line-height: 1.6;
+}
+
+a {
+  color: #2f6fed;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding-top: 70px;
+}
+
+/* navbar */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px 40px;
+  background: #eef2f6;
+  border-bottom: 1px solid #d3dce6;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #14202b;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.links a {
+  text-decoration: none;
+  color: #55677a;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+.links a:hover {
+  color: #14202b;
+  border-bottom: 2px solid #2f6fed;
+}
+
+.theme-buttons button {
+  padding: 6px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #ffffff;
+  color: #14202b;
+  border: 1px solid #d3dce6;
+}
+
+.theme-buttons button:hover {
+  background: #2f6fed;
+  color: #ffffff;
+}
+
+/* top section */
+.hero {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding-top: 60px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  color: #55677a;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #2f6fed;
+  transition: transform 0.3s;
+}
+
+.photo:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #2f6fed;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+/* about */
+#about p {
+  color: #55677a;
+}
+
+/* experience */
+.card {
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 15px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateX(8px);
+  border-color: #2f6fed;
+}
+
+.small {
+  color: #55677a;
+  font-size: 14px;
+}
+
+/* hobbies */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.hobby {
+  background: #ffffff;
+  border: 1px solid #d3dce6;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+.hobby-grid .hobby a {
+  color: inherit;
+}
+.hobby:hover {
+  transform: translateY(-6px);
+  background: #2f6fed;
+  color: #ffffff;
+}
+
+.photo2 {
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* contact */
+#contact p {
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #55677a;
+  padding: 50px 0 30px;
+}
+
+/* dark mode (only works when the body has the class "dark") */
+body.dark {
+  background: #0f1720;
+  color: #e8eef4;
+}
+
+body.dark a {
+  color: #7cc4ff;
+}
+
+body.dark nav {
+  background: #0f1720;
+  border-bottom: 1px solid #28384a;
+}
+
+body.dark .logo {
+  color: #e8eef4;
+}
+
+body.dark .links a {
+  color: #93a5b8;
+}
+
+body.dark .links a:hover {
+  color: #e8eef4;
+  border-bottom: 2px solid #7cc4ff;
+}
+
+body.dark .theme-buttons button {
+  background: #17222e;
+  color: #e8eef4;
+  border: 1px solid #28384a;
+}
+
+body.dark .theme-buttons button:hover {
+  background: #7cc4ff;
+  color: #0f1720;
+}
+
+body.dark .hero-text p,
+body.dark #about p,
+body.dark .small,
+body.dark footer {
+  color: #93a5b8;
+}
+
+body.dark .photo {
+  border: 4px solid #7cc4ff;
+}
+
+body.dark .button {
+  background: #7cc4ff;
+  color: #0f1720;
+}
+
+body.dark .card,
+body.dark .hobby {
+  background: #17222e;
+  border: 1px solid #28384a;
+}
+
+body.dark .card:hover {
+  border-color: #7cc4ff;
+}
+
+body.dark .hobby:hover {
+  background: #7cc4ff;
+  color: #0f1720;
+}
+
+/* tablet and phone */
+@media (max-width: 700px) {
+  nav {
+    position: static;
+    justify-content: center;
+    padding: 12px 20px;
+  }
+
+  .links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    padding-top: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .photo {
+    width: 180px;
+    height: 180px;
+  }
+
+  section {
+    padding-top: 50px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
+
+/* small phone */
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .photo {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hobby-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo2 {
+    width: 160px;
+    height: 160px;
+  }
+}
